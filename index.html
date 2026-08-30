@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat with Ranjani</title>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Chatbot Container -->
+    <div class="chatbot">
+
+        <!-- =========================
+             LEFT SIDE - AVATAR
+        ========================== -->
+        <div class="avatar-section">
+
+            <!-- Online Status -->
+            <div class="online-status">
+                <span class="status-dot"></span>
+                Online
+            </div>
+
+            <!-- Ranjani Avatar -->
+            <div class="avatar-container">
+                <img
+                    src="assets/ranjani-avatar.png"
+                    alt="Ranjani avatar"
+                    class="avatar"
+                >
+            </div>
+
+            <!-- Avatar Name -->
+            <div class="avatar-info">
+                <h2>Ranjani</h2>
+                <p>Virtual Assistant</p>
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             RIGHT SIDE - CHAT
+        ========================== -->
+        <div class="chat-section">
+
+            <!-- Chat Header -->
+            <header class="chat-header">
+
+                <div class="header-info">
+                    <h1>Chat with Ranjani 💜</h1>
+
+                    <p>
+                        Ask me about Ranjani, her skills,
+                        projects, education, or experience.
+                    </p>
+                </div>
+
+                <!-- Clear Chat Button -->
+                <button
+                    class="clear-button"
+                    id="clear-chat"
+                    type="button"
+                    aria-label="Clear chat"
+                    title="Clear chat"
+                >
+                    ↻
+                </button>
+
+            </header>
+
+
+            <!-- =========================
+                 CHAT MESSAGES
+            ========================== -->
+
+            <!--
+                Only this section will scroll
+                when the conversation becomes long.
+            -->
+            <div
+                class="messages"
+                id="messages"
+                aria-live="polite"
+            >
+
+                <!-- First Bot Message -->
+                <div class="message bot-message">
+
+                    <div class="message-content">
+                        <p>
+                            Hi! 👋 I'm Ranjani's virtual assistant.
+                        </p>
+
+                        <p>
+                            Ask me anything about her skills,
+                            projects, education, or experience.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 SUGGESTED QUESTIONS
+            ========================== -->
+
+            <div class="suggestions">
+
+                <button
+                    type="button"
+                    class="suggestion-button"
+                    data-question="Hi, who are you?"
+                >
+                    Who are you?
+                </button>
+
+                <button
+                    type="button"
+                    class="suggestion-button"
+                    data-question="What are your skills?"
+                >
+                    Skills
+                </button>
+
+                <button
+                    type="button"
+                    class="suggestion-button"
+                    data-question="Tell me about your projects."
+                >
+                    Projects
+                </button>
+
+                <button
+                    type="button"
+                    class="suggestion-button"
+                    data-question="Tell me about your education."
+                >
+                    Education
+                </button>
+
+            </div>
+
+
+            <!-- =========================
+                 MESSAGE INPUT
+            ========================== -->
+
+            <form
+                class="message-form"
+                id="message-form"
+                autocomplete="off"
+            >
+
+                <!-- User Input -->
+                <input
+                    type="text"
+                    id="user-input"
+                    name="message"
+                    placeholder="Ask a question about Ranjani..."
+                    aria-label="Type your question"
+                >
+
+                <!-- Send Button -->
+                <button
+                    type="submit"
+                    class="send-button"
+                >
+                    Send
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
